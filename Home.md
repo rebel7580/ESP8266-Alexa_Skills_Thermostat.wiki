@@ -11,12 +11,12 @@ TCP code used to talk to the HomeVision system is a modified version from Big Da
 
 ## Overview
 
-> Amazon Echo/Dot           <--->              |    <--->   Alexa Skill
->                                              |               |
->                                          WiFi Router         | Http
->                                              |               |
-> HomeVsionXL w/NetIO <---> ESP8266-01s <--->  |    <--->  Heroku Service
->                      TCP                 Websocket
+     Amazon Echo/Dot           <--->              |    <--->   Alexa Skill
+                                                  |               |
+                                              WiFi Router         | Http
+                                                  |               |
+     HomeVsionXL w/NetIO <---> ESP8266-01s <--->  |    <--->  Heroku Service
+                          TCP                 Websocket
 
 
 
