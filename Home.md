@@ -23,7 +23,7 @@ TCP code used to talk to the HomeVision system is a modified version from _Big D
 ## Alexa Skill
 The standard built-in smart home capabilities of Alexa are limited to commands like "turn on", "turn off", "set to 50%", etc., with no real data returns.
 To provide "custom" command phrases to interact with the thermostat (e.g., "set to heat", "What's the temperature?",
-and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, phrases, and slots mention there, use the following (also see [Alexa Skill Uterances](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/alexa%20utterences.txt)):
+and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, sample utterences, intent slots and slot types mention there, use the following (also see [Alexa Skill Utterances](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/alexa%20skill%20utterences.txt)):
 
 
     Intent:
