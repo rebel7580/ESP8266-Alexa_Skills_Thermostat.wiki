@@ -23,6 +23,39 @@ TCP code used to talk to the HomeVision system is a modified version from Big Da
 The standard built-in smart home capabilities of Alexa are limited to commands like "turn on", "turn off", "set to 50%", etc., with no real data returns.
 To provide "custom" command phrases to interact with the thermostat (e.g., "set to heat", "What's the temperature?",
 and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, phrases, and slots mention there, use the following:
+    Intent:
+     thermostat
+
+    Utterances:
+     set mode to {state}
+     set {instance} to {setting} degrees
+     set {instance} to {setting}
+     {question} the {instance}
+
+    Intent Slots:
+     question: List_question
+     state: List_state
+     instance: List_instance
+     setting: AMAZON.NUMBER
+
+    Slot Types:
+     list_question: what is; synonym: what's, get
+     list_state:    heat;
+                    cool; 
+                    off
+     list_instance: temperature; synonym: temp
+                    setpoint; synonym: target, set point, setting
+                    mode;
+     AMAZON.NUMBER
+
+## Heroku Service
+An app running on Heroku's service is used to provide an intermediary between the Alexa skill and the ESP8266 running in your local network.
+The Alexa skill will communicates with the Heroku app via http; and because the ESP8266 sets up a websocket connection to the Heroku app, no special port opening is required in your local network's firewall. Follow the instructions in the tutorial to set up your Heroku app. (You will need to sign up for a free Heroku account.)
+
+## ESP8266 Sketch
+Again, follow the tutorial -- but use the button on the README file in _this_ Git Project!)
+IN addition to setting your WiFi SSID and password, you will need to add in the IP address and Port of your NetIO plug-in. 
+
 
 
 
