@@ -10,7 +10,8 @@ This project is based on the work and guidance of _Nassir Malik_. See his YouTub
 TCP code used to talk to the HomeVision system is a modified version from _Big Dan the Blogging Man_ at <https://bigdanzblog.wordpress.com/2016/02/09/esp8266arduino-ide-communicating-with-tcp/>
 
 ## Overview of Connectivity
-
+                    Home LAN                                     Cloud
+    
      Amazon Echo/Dot      <--------------------->  |  <----->   Alexa Skill
                                                    |               |
                                                WiFi Router         | Http
@@ -23,6 +24,8 @@ TCP code used to talk to the HomeVision system is a modified version from _Big D
 The standard built-in smart home capabilities of Alexa are limited to commands like "turn on", "turn off", "set to 50%", etc., with no real data returns.
 To provide "custom" command phrases to interact with the thermostat (e.g., "set to heat", "What's the temperature?",
 and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, phrases, and slots mention there, use the following:
+
+
     Intent:
      thermostat
 
