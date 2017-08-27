@@ -56,7 +56,7 @@ An app running on Heroku's service is used to provide an intermediary between th
 The Alexa skill will communicates with the Heroku app via http; and because the ESP8266 sets up a websocket connection to the Heroku app, no special port opening is required in your local network's firewall. Follow the instructions in the tutorial to set up your Heroku app. (You will need to sign up for a free Heroku account.)
 
 ## ESP8266 Sketch
-Again, follow the tutorial -- but use the button on the README file in _this_ Git Project!)
+Again, follow the tutorial -- but use the button on the [README file](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/README.md) in _this_ Git Project!)
 IN addition to setting your WiFi SSID and password, you will need to add in the IP address and Port of your NetIO plug-in. 
 
 
