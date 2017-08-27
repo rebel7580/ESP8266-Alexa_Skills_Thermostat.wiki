@@ -1,6 +1,6 @@
 # Welcome to the ESP8266-Alexa_Skills_Thermostat wiki!
 This project provides control of an RCS TR15B thermostat that is connected to a Custom Solutions HomeVision Controller.
-IN addition to this hardware, HomeVisionXL software and the NetIO plug-i are required.
+In addition to this hardware, HomeVisionXL software and the NetIO plug-i are required.
 
 **Therefore, this project is aimed at a very specific (and small!) audience.**
 
@@ -9,16 +9,20 @@ This is based on the work of Nassir Malik. See his Youtube tutorials at <https:/
 
 TCP code used to talk to the HomeVision system is a modified version from Big Dan the Blogging Man at <https://bigdanzblog.wordpress.com/2016/02/09/esp8266arduino-ide-communicating-with-tcp/>
 
-## Overview
+## Overview of Connectivity
 
-     Amazon Echo/Dot           <--->              |    <--->   Alexa Skill
-                                                  |               |
-                                              WiFi Router         | Http
-                                                  |               |
-     HomeVsionXL w/NetIO <---> ESP8266-01s <--->  |    <--->  Heroku Service
+     Amazon Echo/Dot      <--------------------->  |  <----->   Alexa Skill
+                                                   |               |
+                                               WiFi Router         | Http
+                                                   |               |
+     HomeVisionXL w/NetIO <---> ESP8266-01s <--->  |  <----->  Heroku Service
                           TCP                 Websocket
 
 
+## Alexa Skill
+The standard built-in smart home capabilities of Alexa are limited to commands like "turn on", "turn off", "set to 50%", etc., with no real data returns.
+To provide "custom" command phrases to interact with the thermostat (e.g., "set to heat", "What's the temperature?",
+and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, phrases, and slots mention there, use the following:
 
 
 
