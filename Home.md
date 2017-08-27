@@ -53,7 +53,7 @@ and to get specific return information, like thermostat mode and temperature, an
 
 ## Heroku Service
 An app running on Heroku's service is used to provide an intermediary between the Alexa skill and the ESP8266 running in your local network.
-The Alexa skill will communicates with the Heroku app via http and with the ESP8266 via websockets.  Because the ESP8266 sets up a websocket connection to the Heroku app, no special port opening is required in your local network's firewall. Follow the instructions in the tutorial to set up your Heroku app, but use the button on the [README file](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/README.md) in _this_ Git Project!). (You will need to sign up for a free Heroku account.)
+The Alexa skill will communicates with the Heroku app via http and with the ESP8266 via websockets.  Because the ESP8266 sets up a websocket connection to the Heroku app, no special port opening is required in your local network's firewall. Follow the instructions in the tutorial to set up your Heroku app, but use the button on the [README file](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/README.md) in _this_ Git Project! (You will need to sign up for a free Heroku account.)
 
 ## ESP8266 Sketch
 Again, follow the tutorial -- 
