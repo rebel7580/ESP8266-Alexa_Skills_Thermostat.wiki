@@ -62,6 +62,6 @@ In addition to setting your WiFi SSID and password, you will need to add in the 
 ## Hardware
 In its final form, I coupled the ESP8266 with a HiLetgo AMS1117 5v to 3.3v power module and mounted that on a 5v wall supply. The whole thing just plugs into a convenient power outlet. The board also has pins for programming in case there is a need to change the software.
 
-
+![](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/20170904_135543%20editted.jpg)
 
 
