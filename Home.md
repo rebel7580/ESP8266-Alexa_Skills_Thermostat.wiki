@@ -43,7 +43,8 @@ and to get specific return information, like thermostat mode and temperature, an
 	set mode to [heat|cool|off]
 	set temperature to xx
 	set temperature to xx degrees
-	(Note: "set temperature" actuall sets the setpoint. "temperature" is used here to avoid confusing Alexa w.r.t "set" and "setpoint".)
+	(Note: "set temperature" actually sets the setpoint.
+         "temperature" is used here to avoid confusing Alexa w.r.t "set" and "setpoint".)
 
 	Intent:
 	thermostat
