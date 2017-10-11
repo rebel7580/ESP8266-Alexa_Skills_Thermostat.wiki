@@ -26,7 +26,7 @@ To provide "custom" command phrases to interact with the thermostat (e.g., "set 
 and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, sample utterences, intent slots and slot types mentioned there, use the following (also see [Alexa Skill Utterances](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/alexa%20skill%20utterences.txt)):
 
 
-   Sample acceptable sentences:
+    Sample acceptable sentences:
       Alexa, Ask thermostat:
         what is the Temperature
         what is the setpoint
@@ -46,10 +46,10 @@ and to get specific return information, like thermostat mode and temperature, an
 	(Note: "set temperature" actually sets the setpoint.
          "temperature" is used here to avoid confusing Alexa w.r.t "set" and "setpoint".)
 
-   Intent:
+    Intent:
         thermostat
 
-   Utterances:
+    Utterances:
         set mode to {state}
         set {instance} to {setting} degrees
         set {instance} to {setting}
@@ -61,7 +61,7 @@ and to get specific return information, like thermostat mode and temperature, an
         instance: List_instance
         setting: AMAZON.NUMBER
 
-   Slot Types:
+    Slot Types:
         list_question: what is; synonym: what's, get
         list_state: heat;
                     cool; 
