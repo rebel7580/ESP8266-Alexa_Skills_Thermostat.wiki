@@ -55,7 +55,7 @@ and to get specific return information, like thermostat mode and temperature, an
         set {instance} to {setting}
         {question} the {instance}
 
-   Intent Slots:
+    Intent Slots:
         question: List_question
         state: List_state
         instance: List_instance
