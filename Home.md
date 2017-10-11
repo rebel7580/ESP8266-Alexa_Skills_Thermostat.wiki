@@ -26,30 +26,51 @@ To provide "custom" command phrases to interact with the thermostat (e.g., "set 
 and to get specific return information, like thermostat mode and temperature, an Alexa skill is required. Creating a skill is fairly straightforward. Take a look at the above YouTube Tutorial for general steps to create the skill. However, instead of the specific intent, sample utterences, intent slots and slot types mentioned there, use the following (also see [Alexa Skill Utterances](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/alexa%20skill%20utterences.txt)):
 
 
-    Intent:
-     thermostat
+	Sample acceptable sentences:
+	Alexa, Ask thermostat:
+	what is the Temperature
+	what is the setpoint
+	what is the mode
+	what is the status
+	what's the Temperature
+	what's the setpoint
+	what's the mode
+	what's the status
+	get the Temperature
+	get the setpoint
+	get the mode
+	get the status
+	set mode to [heat|cool|off]
+	set temperature to xx
+	set temperature to xx degrees
+	(Note: "set temperature" actuall sets the setpoint. "temperature" is used here to avoid confusing Alexa w.r.t "set" and "setpoint".)
 
-    Utterances:
-     set mode to {state}
-     set {instance} to {setting} degrees
-     set {instance} to {setting}
-     {question} the {instance}
+	Intent:
+	thermostat
 
-    Intent Slots:
-     question: List_question
-     state: List_state
-     instance: List_instance
-     setting: AMAZON.NUMBER
+	Utterances:
+	set mode to {state}
+	set {instance} to {setting} degrees
+	set {instance} to {setting}
+	{question} the {instance}
 
-    Slot Types:
-     list_question: what is; synonym: what's, get
-     list_state:    heat;
-                    cool; 
-                    off
-     list_instance: temperature; synonym: temp
-                    setpoint; synonym: target, set point, setting
-                    mode;
-     AMAZON.NUMBER
+	Intent Slots:
+	question: List_question
+	state: List_state
+	instance: List_instance
+	setting: AMAZON.NUMBER
+
+	Slot Types:
+	list_question: what is; synonym: what's, get
+	list_state: heat;
+	cool; 
+	off
+	list_instance: temperature; synonym: temp
+	       setpoint; synonym: target, set point, setting
+	       mode;
+	       status;
+	AMAZON.NUMBER
+
 
 ## Heroku Service
 An app running on Heroku's service is used to provide an intermediary between the Alexa skill and the ESP8266 running in your local network.
