@@ -72,7 +72,7 @@ and to get specific return information, like thermostat mode and temperature, an
                        status;
         AMAZON.NUMBER
 
-Here's the full [Alexa Skill JSON](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/alexa%20skill%20Skill.json))
+Here's the full [Alexa Skill JSON](https://github.com/rebel7580/ESP8266-Alexa_Skills_Thermostat/blob/master/Skill.json))
 
 ## Heroku Service
 An app running on Heroku's service is used to provide an intermediary between the Alexa skill and the ESP8266 running in your local network.
