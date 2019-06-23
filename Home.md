@@ -5,7 +5,7 @@ In addition to this hardware, HomeVisionXL software and the NetIO plug-in are re
 **Therefore, this project is aimed at a very specific (and small!) audience.**
 
 ## Credits:
-This project is based on the work and guidance of _Nassir Malik_. See his YouTube tutorials at <https://www.youtube.com/channel/UCn8v7OzXk7IqRdKZdf14yjA> and code at <https://github.com/nassir-malik>
+This project is based on the work and guidance of _Nassir Malik_. See his YouTube tutorials at https://www.youtube.com/channel/UCn8v7OzXk7IqRdKZdf14yjA , specifically https://www.youtube.com/watch?v=OrhkuJiahDs, and code at https://github.com/nassir-malik.
 
 TCP code used to talk to the HomeVision system is a modified version from _Big Dan the Blogging Man_ at <https://bigdanzblog.wordpress.com/2016/02/09/esp8266arduino-ide-communicating-with-tcp/>
 
